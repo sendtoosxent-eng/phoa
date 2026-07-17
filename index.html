@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PHOA Couriers | Fast, Safe &amp; Reliable Deliveries Across Uganda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Shared Style Guidance Mapping -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "success-green": "#16A34A",
+                        "glass-bg": "rgba(255, 255, 255, 0.7)",
+                        "inverse-primary": "#62df7d",
+                        "surface-container": "#e5eeff",
+                        "surface-variant": "#d3e4fe",
+                        "inverse-surface": "#213145",
+                        "on-secondary-container": "#5c2400",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#7ffc97",
+                        "surface-bright": "#f8f9ff",
+                        "secondary-container": "#fd761a",
+                        "on-surface": "#0b1c30",
+                        "on-tertiary-fixed-variant": "#8a143c",
+                        "on-primary-container": "#f7fff2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-light": "#F8FAFC",
+                        "warning-orange": "#F97316",
+                        "secondary-fixed": "#ffdbca",
+                        "surface-container-high": "#dce9ff",
+                        "surface-tint": "#006e2d",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-tertiary-fixed": "#3f0016",
+                        "on-error-container": "#93000a",
+                        "secondary": "#9d4300",
+                        "tertiary": "#a72d51",
+                        "tertiary-fixed-dim": "#ffb2bf",
+                        "surface-container-low": "#eff4ff",
+                        "outline": "#6e7b6c",
+                        "secondary-fixed-dim": "#ffb690",
+                        "primary": "#006b2c",
+                        "tertiary-container": "#c74668",
+                        "primary-container": "#00873a",
+                        "on-primary-fixed-variant": "#005320",
+                        "surface-dim": "#cbdbf5",
+                        "on-secondary-fixed": "#341100",
+                        "ink-dark": "#0F172A",
+                        "surface": "#f8f9ff",
+                        "on-tertiary-container": "#fffbff",
+                        "tertiary-fixed": "#ffd9de",
+                        "on-surface-variant": "#3e4a3d",
+                        "outline-variant": "#bdcaba",
+                        "on-primary-fixed": "#002109",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#62df7d",
+                        "background": "#f8f9ff",
+                        "on-background": "#0b1c30",
+                        "on-secondary-fixed-variant": "#783200",
+                        "error-container": "#ffdad6"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "container-max": "1280px",
+                        "section-gap": "80px",
+                        "stack-sm": "8px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "unit": "8px",
+                        "stack-lg": "32px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "display": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    fontSize: {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(22, 163, 74, 0.05) 0%, rgba(249, 115, 22, 0.05) 100%);
+        }
+        @keyframes pulse-custom {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.4); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(22, 163, 74, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+        }
+        .animate-pulse-custom {
+            animation: pulse-custom 2s infinite;
+        }
+        .reveal-up { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .reveal-up.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-surface-light text-on-surface font-body-md">
+<!-- Header / TopNavBar (JSON Anchored) -->
+<header class="fixed top-0 w-full z-50 backdrop-blur-md bg-glass-bg border-b border-outline-variant/30 transition-all duration-300 ease-in-out shadow-sm h-20">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-full">
+<a class="flex items-center gap-2" href="#">
+<img alt="PHOA Logo" class="h-10 md:h-12 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgXiwf2D8lpFHOjd_kGEGKRyq9qviFF6N4bZrquAb6gwzjSXncK5T7WOjmlRqr0tkCUbqv0w1wjOwsjWw9jusM3FtA9KsYHgFZEBFZlyOjVjmQe1-DYnRd-m959nMGJ1l7XP4NsMa87_wOPoUskdMhgFkLyKqNu7aCZTH08TvUGri1xEVliGO2lMErVGjr1qtfZlEoS9QxK3OfPTfeOAuufSmQZXxzLIQ0qSrRat8MtBCO11pI4xWd"/>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#tracking">Tracking</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#pricing">Pricing</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#coverage">Coverage</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block px-6 py-2.5 bg-surface-container text-primary font-bold rounded-lg hover:bg-surface-container-high transition-all font-body-md">Track Package</button>
+<button class="px-6 py-2.5 bg-success-green text-white font-bold rounded-lg hover:scale-[1.02] active:scale-95 transition-all shadow-md font-body-md">Book Delivery</button>
+<button class="md:hidden text-on-surface" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center overflow-hidden hero-gradient" id="home">
+<div class="max-w-container-max mx-auto px-gutter grid lg:grid-cols-2 gap-12 items-center relative z-10">
+<div class="reveal-up" id="hero-content">
+<span class="inline-block px-4 py-1.5 bg-success-green/10 text-success-green rounded-full font-label-md text-label-md mb-6">Reliable Logistics Partner</span>
+<h1 class="font-display text-display text-on-surface mb-6 leading-tight">
+                        Fast, Safe &amp; Reliable <span class="text-success-green">Deliveries</span> Across Uganda
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl">
+                        PHOA Couriers delivers documents, parcels, food, packages, and business shipments quickly and securely throughout Kampala and the rest of Uganda.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 mb-12">
+<button class="px-8 py-4 bg-success-green text-white rounded-xl font-headline-md shadow-lg hover:translate-y-[-2px] transition-transform flex items-center justify-center gap-2">
+                            Book Delivery <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="px-8 py-4 bg-warning-orange text-white rounded-xl font-headline-md shadow-lg hover:translate-y-[-2px] transition-transform flex items-center justify-center gap-2">
+                            Track Package <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</button>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-3 gap-8 pt-8 border-t border-outline-variant">
+<div>
+<p class="font-headline-lg text-headline-lg text-on-surface">10,000+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Deliveries</p>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-on-surface">98%</p>
+<p class="font-label-md text-label-md text-on-surface-variant">On-time Rate</p>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-on-surface">500+</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Business Clients</p>
+</div>
+</div>
+</div>
+<div class="relative hidden lg:block reveal-up" style="transition-delay: 200ms;">
+<div class="rounded-3xl overflow-hidden shadow-2xl relative z-20">
+<img class="w-full h-auto object-cover aspect-[4/3]" data-alt="A professional PHOA Couriers delivery van and a motorcycle courier parked on a sunlit street in Kampala, Uganda, showcasing a modern, high-energy logistics operation. The lighting is bright and warm, emphasizing the vibrant green and orange brand colors. The background features a clean city environment with lush trees and tall buildings under a clear blue sky, evoking a sense of velocity and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5agFLTs55gvf6aDGxjLKzn1ZoyYn6vBlaeVmAfaWof0vw9U9qb98QmO-KqRdmhnE1KO8EQkG7SeJ1QVeH7A5bnYwuXmjJTkpVQ7f4flVQjTzZC2tiqKz8eRar3PWHXUwiJgJJrBuft918mZ73EvXFW50zEcD0zQcI_wWsk1Y5f-2dhLEAYhxbweHv66FuJFdZzF8dFTRsI_bXPpQKCqqqQbwCSh7UCSjViQeNawLrx4plFUsiXLsz"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl shadow-xl z-30 max-w-[280px]">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-12 h-12 bg-success-green rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Fast Pick-up</p>
+<p class="font-headline-md text-headline-md text-on-surface">Within 30 Mins</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tracking Section -->
+<section class="py-section-gap" id="tracking">
+<div class="max-w-4xl mx-auto px-gutter">
+<div class="glass-card p-8 md:p-12 rounded-[2rem] shadow-2xl border border-white/50 reveal-up">
+<div class="text-center mb-10">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Track Your Package</h2>
+<p class="text-on-surface-variant">Real-time updates on your shipment status</p>
+</div>
+<div class="flex flex-col md:flex-row gap-4 mb-8">
+<div class="flex-grow relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant material-symbols-outlined" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl border border-outline-variant focus:border-success-green focus:ring-4 focus:ring-success-green/10 transition-all font-body-md outline-none" placeholder="Enter tracking number (e.g. PH123456)" type="text"/>
+</div>
+<button class="px-10 py-4 bg-success-green text-white font-bold rounded-xl shadow-lg hover:scale-[1.02] transition-all">Track Now</button>
+</div>
+<!-- Dummy Result Card -->
+<div class="bg-surface-container/50 rounded-2xl p-6 border border-surface-container-high animate-pulse-custom">
+<div class="flex justify-between items-start mb-6">
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-outline mb-1">Tracking ID</p>
+<p class="font-headline-md text-headline-md text-primary">PH123456</p>
+</div>
+<span class="px-4 py-1.5 bg-warning-orange/10 text-warning-orange rounded-full font-label-md text-label-md">Out For Delivery</span>
+</div>
+<div class="grid sm:grid-cols-2 gap-6">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-success-green" data-icon="my_location">my_location</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Current Location</p>
+<p class="font-label-md text-label-md text-on-surface">Kampala Central, Market St.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-success-green" data-icon="schedule">schedule</span>
+<div>
+<p class="font-label-sm text-label-sm text-outline">Est. Delivery</p>
+<p class="font-label-md text-label-md text-on-surface">Today, 2:45 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-section-gap bg-surface-container-lowest" id="services">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Premium Services</h2>
+<p class="text-on-surface-variant font-body-md">From quick document runs to large-scale enterprise logistics, we have a solution for every need.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 50ms;">
+<div class="w-14 h-14 bg-success-green/10 text-success-green rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="package_2">package_2</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Parcel Delivery</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Reliable local and upcountry shipping for items of all sizes. Secure handling guaranteed.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 100ms;">
+<div class="w-14 h-14 bg-warning-orange/10 text-warning-orange rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="description">description</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Document Runs</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Confidential and swift delivery for legal papers, bank documents, and office mail.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 150ms;">
+<div class="w-14 h-14 bg-success-green/10 text-success-green rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Food &amp; Grocery</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Specialized delivery for restaurants and households. Fresh and fast to your doorstep.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 200ms;">
+<div class="w-14 h-14 bg-warning-orange/10 text-warning-orange rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="business_center">business_center</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Business Logistics</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">End-to-end supply chain solutions for e-commerce and retail partners.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 250ms;">
+<div class="w-14 h-14 bg-success-green/10 text-success-green rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="timer">timer</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Same Day Delivery</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Urgent delivery within Kampala and Entebbe. If it's today, we make it happen.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all border border-outline-variant/30 group reveal-up" style="transition-delay: 300ms;">
+<div class="w-14 h-14 bg-warning-orange/10 text-warning-orange rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined !text-[32px]" data-icon="local_shipping">local_shipping</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-3">Upcountry Shipping</h3>
+<p class="text-on-surface-variant mb-6 font-body-md">Extensive network covering Mbarara, Jinja, Gulu, and more. Uganda-wide reach.</p>
+<button class="text-primary font-bold flex items-center gap-2 group-hover:gap-3 transition-all">Learn More <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span></button>
+</div>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-section-gap">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">How It Works</h2>
+<p class="text-on-surface-variant">Simple, transparent, and efficient process</p>
+</div>
+<div class="grid md:grid-cols-4 gap-8 relative">
+<!-- Connector line (hidden on mobile) -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-outline-variant -translate-y-1/2 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center reveal-up" style="transition-delay: 50ms;">
+<div class="w-16 h-16 bg-white border-4 border-success-green rounded-full flex items-center justify-center mb-6 shadow-lg">
+<span class="material-symbols-outlined text-primary !text-[28px]" data-icon="edit_calendar">edit_calendar</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Book Delivery</h4>
+<p class="text-on-surface-variant text-label-md">Request a pickup via app, web, or phone call.</p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center reveal-up" style="transition-delay: 150ms;">
+<div class="w-16 h-16 bg-white border-4 border-warning-orange rounded-full flex items-center justify-center mb-6 shadow-lg">
+<span class="material-symbols-outlined text-warning-orange !text-[28px]" data-icon="inventory_2">inventory_2</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">We Pick Up</h4>
+<p class="text-on-surface-variant text-label-md">Our courier arrives at your location within minutes.</p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center reveal-up" style="transition-delay: 250ms;">
+<div class="w-16 h-16 bg-white border-4 border-success-green rounded-full flex items-center justify-center mb-6 shadow-lg">
+<span class="material-symbols-outlined text-primary !text-[28px]" data-icon="transit_enterexit">transit_enterexit</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">In Transit</h4>
+<p class="text-on-surface-variant text-label-md">Follow your package journey in real-time on our map.</p>
+</div>
+<!-- Step 4 -->
+<div class="relative z-10 flex flex-col items-center text-center reveal-up" style="transition-delay: 350ms;">
+<div class="w-16 h-16 bg-white border-4 border-warning-orange rounded-full flex items-center justify-center mb-6 shadow-lg">
+<span class="material-symbols-outlined text-warning-orange !text-[28px]" data-icon="task_alt">task_alt</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Delivered</h4>
+<p class="text-on-surface-variant text-label-md">Handover with confirmation and proof of delivery.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-section-gap bg-surface-container-low" id="pricing">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Affordable Pricing</h2>
+<p class="text-on-surface-variant">Standard rates within Kampala Metro. Contact for volume or upcountry.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Pricing Card 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/30 hover:border-success-green/50 transition-all reveal-up">
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-2">Small Parcel</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-label-md text-label-md text-on-surface-variant">UGX</span>
+<span class="font-display text-[32px] text-on-surface">8,000</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Max 2kg weight</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Within Kampala Central</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Same day delivery</li>
+</ul>
+<button class="w-full py-3 bg-surface-container text-primary font-bold rounded-lg hover:bg-surface-container-high transition-colors">Choose Plan</button>
+</div>
+<!-- Pricing Card 2 (Featured) -->
+<div class="bg-white p-8 rounded-2xl shadow-xl border-2 border-success-green relative overflow-hidden reveal-up" style="transition-delay: 100ms;">
+<div class="absolute top-4 right-[-35px] bg-warning-orange text-white text-[10px] font-bold py-1 px-10 rotate-45 uppercase">Popular</div>
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-2">Medium Box</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-label-md text-label-md text-on-surface-variant">UGX</span>
+<span class="font-display text-[32px] text-on-surface">15,000</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Max 10kg weight</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Greater Kampala</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Multi-stop pickup</li>
+</ul>
+<button class="w-full py-3 bg-success-green text-white font-bold rounded-lg shadow-md hover:scale-[1.02] transition-all">Choose Plan</button>
+</div>
+<!-- Pricing Card 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/30 hover:border-success-green/50 transition-all reveal-up" style="transition-delay: 200ms;">
+<p class="font-label-md text-label-md text-outline uppercase tracking-wider mb-2">Large Cargo</p>
+<div class="flex items-baseline gap-1 mb-6">
+<span class="font-label-md text-label-md text-on-surface-variant">UGX</span>
+<span class="font-display text-[32px] text-on-surface">25,000+</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> 10kg - 50kg weight</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Bulk transport</li>
+<li class="flex items-center gap-2 text-label-md text-on-surface-variant"><span class="material-symbols-outlined text-success-green !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Scheduled dispatch</li>
+</ul>
+<button class="w-full py-3 bg-surface-container text-primary font-bold rounded-lg hover:bg-surface-container-high transition-colors">Choose Plan</button>
+</div>
+<!-- Pricing Card 4 -->
+<div class="bg-inverse-surface p-8 rounded-2xl shadow-sm reveal-up" style="transition-delay: 300ms;">
+<p class="font-label-md text-label-md text-surface-variant uppercase tracking-wider mb-2">Business</p>
+<div class="mb-6">
+<span class="font-display text-[32px] text-white">Custom</span>
+</div>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-label-md text-surface-variant"><span class="material-symbols-outlined text-primary-fixed !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Volume discounts</li>
+<li class="flex items-center gap-2 text-label-md text-surface-variant"><span class="material-symbols-outlined text-primary-fixed !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Dedicated account mgr</li>
+<li class="flex items-center gap-2 text-label-md text-surface-variant"><span class="material-symbols-outlined text-primary-fixed !text-sm" data-icon="check_circle" data-weight="fill">check_circle</span> Monthly invoicing</li>
+</ul>
+<button class="w-full py-3 bg-primary-container text-white font-bold rounded-lg hover:opacity-90 transition-opacity">Contact Us</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Coverage Section -->
+<section class="py-section-gap overflow-hidden" id="coverage">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Our Nationwide Reach</h2>
+<p class="text-on-surface-variant font-body-lg mb-8">While we dominate Kampala, Entebbe, and Jinja, our network extends to all major towns across Uganda. No destination is too remote for PHOA.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-success-green/10 text-success-green rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="location_city">location_city</span>
+</div>
+<div>
+<h5 class="font-headline-md text-label-md text-on-surface mb-1">Prime Zones (30min Pickup)</h5>
+<p class="text-on-surface-variant text-label-sm">Kampala, Entebbe, Wakiso, Jinja City</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 bg-warning-orange/10 text-warning-orange rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="distance">distance</span>
+</div>
+<div>
+<h5 class="font-headline-md text-label-md text-on-surface mb-1">Extended Zones (Same Day)</h5>
+<p class="text-on-surface-variant text-label-sm">Mbarara, Gulu, Mbale, Arua, Fort Portal</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative reveal-up" style="transition-delay: 200ms;">
+<div class="rounded-3xl border-8 border-white shadow-2xl overflow-hidden glass-card">
+<img class="w-full h-auto" data-alt="A sophisticated interactive service coverage map of Uganda. The map is minimalist with a clean gray background, highlighting PHOA Courier service areas in vibrant green (prime zones) and glowing orange (extended zones). Major cities like Kampala, Jinja, Gulu, and Mbarara are clearly marked with glowing location pins. The UI feels technical and precise, with floating data overlays showing real-time courier density." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5rUJQVRVrh6ui2Q6lmjPdgdOWhgqGfo00qnMI-iXoUwOLmvCHpjzuOgDGMPY2pxc4R_9RirVMbXkX0ep6Zmz2y43CSOCBjUkT15FnjTM6RT3Di9DK-FVDT30_qOEI4wFTBF9C1Jvc6LonVV1oMJrrUepu8ypIruqPQI3s4aEJCu9amJweEftlQGsPMCKbY7MUTkStEMbyuEec8qdEyZ3jVRkJfASXnSVzR3VKk14HG9JU-54JPEwf"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Trusted by Thousands</h2>
+<p class="text-on-surface-variant">What our clients are saying about us</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/30 reveal-up">
+<div class="flex gap-1 text-warning-orange mb-4">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"The fastest courier service I've used in Kampala. My documents always arrive on time, and the tracking is incredibly accurate."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center font-bold text-primary">SM</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sarah Musoke</p>
+<p class="text-label-sm text-outline">Lawyer, Musoke Associates</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/30 reveal-up" style="transition-delay: 100ms;">
+<div class="flex gap-1 text-warning-orange mb-4">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"Excellent service for my e-commerce business. PHOA handles my deliveries to Mbarara and Gulu flawlessly every week."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center font-bold text-primary">BO</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Brian Okello</p>
+<p class="text-label-sm text-outline">Founder, Shop256</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-outline-variant/30 reveal-up" style="transition-delay: 200ms;">
+<div class="flex gap-1 text-warning-orange mb-4">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"Impressive food delivery service. The hot bags really work and the riders are very professional and polite."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center font-bold text-primary">JN</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Janet Namata</p>
+<p class="text-label-sm text-outline">Manager, Urban Eats</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap" id="contact">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid lg:grid-cols-2 gap-16">
+<div class="reveal-up">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Get in Touch</h2>
+<p class="text-on-surface-variant font-body-lg mb-10">Have questions about our services or need a custom quote? Our team is available 24/7 to assist you.</p>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="w-14 h-14 bg-success-green/10 text-success-green rounded-xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-outline mb-1">Email Us</p>
+<p class="font-headline-md text-headline-md text-on-surface">info@phoacouriers.co.ug</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-14 h-14 bg-warning-orange/10 text-warning-orange rounded-xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-outline mb-1">Call Us</p>
+<p class="font-headline-md text-headline-md text-on-surface">+256 700 123 456</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="w-14 h-14 bg-success-green/10 text-success-green rounded-xl flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm uppercase tracking-wider text-outline mb-1">Visit Us</p>
+<p class="font-headline-md text-headline-md text-on-surface">Plot 45, Kampala Road, Uganda</p>
+</div>
+</div>
+</div>
+</div>
+<div class="reveal-up" style="transition-delay: 200ms;">
+<form class="bg-white p-8 md:p-10 rounded-[2rem] shadow-xl border border-outline-variant/30">
+<div class="grid sm:grid-cols-2 gap-6 mb-6">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Your Name</label>
+<input class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-success-green focus:ring-4 focus:ring-success-green/10 transition-all outline-none" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface">Phone Number</label>
+<input class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-success-green focus:ring-4 focus:ring-success-green/10 transition-all outline-none" placeholder="+256 ..." type="tel"/>
+</div>
+</div>
+<div class="space-y-2 mb-6">
+<label class="font-label-md text-label-md text-on-surface">Subject</label>
+<select class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-success-green focus:ring-4 focus:ring-success-green/10 transition-all outline-none">
+<option>Quote Request</option>
+<option>Tracking Issue</option>
+<option>Partnership Enquiry</option>
+<option>Other</option>
+</select>
+</div>
+<div class="space-y-2 mb-8">
+<label class="font-label-md text-label-md text-on-surface">Your Message</label>
+<textarea class="w-full px-4 py-3 rounded-xl border border-outline-variant focus:border-success-green focus:ring-4 focus:ring-success-green/10 transition-all outline-none" placeholder="How can we help?" rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-success-green text-white font-bold rounded-xl shadow-lg hover:scale-[1.01] active:scale-95 transition-all" type="submit">Send Message</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface-variant py-stack-lg mt-section-gap">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+<div class="lg:col-span-1">
+<img alt="PHOA Logo" class="h-10 mb-6 brightness-0 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgXiwf2D8lpFHOjd_kGEGKRyq9qviFF6N4bZrquAb6gwzjSXncK5T7WOjmlRqr0tkCUbqv0w1wjOwsjWw9jusM3FtA9KsYHgFZEBFZlyOjVjmQe1-DYnRd-m959nMGJ1l7XP4NsMa87_wOPoUskdMhgFkLyKqNu7aCZTH08TvUGri1xEVliGO2lMErVGjr1qtfZlEoS9QxK3OfPTfeOAuufSmQZXxzLIQ0qSrRat8MtBCO11pI4xWd"/>
+<p class="text-label-md mb-6 max-w-xs">Connecting Uganda through reliable, fast, and secure delivery solutions for everyone.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-success-green transition-colors" href="#"><span class="material-symbols-outlined !text-xl" data-icon="facebook">face_nod</span></a>
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-success-green transition-colors" href="#"><span class="material-symbols-outlined !text-xl" data-icon="alternate_email">alternate_email</span></a>
+<a class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-success-green transition-colors" href="#"><span class="material-symbols-outlined !text-xl" data-icon="link">link</span></a>
+</div>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-white mb-6">Quick Links</h6>
+<ul class="space-y-3">
+<li><a class="hover:text-white transition-colors" href="#home">Home</a></li>
+<li><a class="hover:text-white transition-colors" href="#services">Our Services</a></li>
+<li><a class="hover:text-white transition-colors" href="#tracking">Track Package</a></li>
+<li><a class="hover:text-white transition-colors" href="#pricing">Pricing Plans</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-white mb-6">Support</h6>
+<ul class="space-y-3">
+<li><a class="hover:text-white transition-colors" href="#">Help Center</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Terms of Service</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Carrier Terms</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-headline-md text-headline-md text-white mb-6">Newsletter</h6>
+<p class="text-label-md mb-4">Get the latest updates and offers.</p>
+<div class="flex">
+<input class="bg-white/10 border-none rounded-l-lg px-4 py-2 w-full outline-none focus:ring-1 focus:ring-primary-fixed" placeholder="Email address" type="email"/>
+<button class="bg-success-green text-white px-4 rounded-r-lg"><span class="material-symbols-outlined" data-icon="send">send</span></button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-label-sm">
+<p>© 2024 PHOA Couriers. All rights reserved.</p>
+<div class="flex gap-8">
+<span>Handcrafted for Excellence in Uganda</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Floating Action Buttons -->
+<div class="fixed bottom-8 right-8 flex flex-col gap-4 z-[999]">
+<a class="w-14 h-14 bg-success-green text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all animate-pulse-custom" href="https://wa.me/256700123456" target="_blank">
+<span class="material-symbols-outlined !text-[32px]" data-icon="chat">chat</span>
+</a>
+<a class="w-14 h-14 bg-warning-orange text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all" href="tel:+256700123456">
+<span class="material-symbols-outlined !text-[32px]" data-icon="call">call</span>
+</a>
+</div>
+<script>
+        // Reveal on scroll logic
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-up').forEach((el) => observer.observe(el));
+
+        // Mobile Menu Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        mobileMenuBtn.addEventListener('click', () => {
+            // Simple alert for prototype purposes, real implementation would toggle a drawer
+            alert('Mobile menu navigation would open here in a full production environment.');
+        });
+
+        // Header Background on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'bg-white/95');
+                header.classList.remove('bg-glass-bg');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/95');
+                header.classList.add('bg-glass-bg');
+            }
+        });
+    </script>
+</body></html>
